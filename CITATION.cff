@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+type: software
+title: NEXUS Research EDGE
+version: 0.1.0.dev6
+message: "Please cite the software version you used. Cite the related reports separately when discussing their findings."
+authors:
+  - family-names: Tajjiou
+    given-names: Younes
+    orcid: "https://orcid.org/0009-0000-0913-1574"
+license: MIT
+abstract: >-
+  NEXUS Research EDGE selects the next measurement on a finite grid.
+  It combines expected boundary confirmations, Gaussian process
+  classification uncertainty and distance from observed points.
+keywords:
+  - sequential experimental design
+  - boundary detection
+  - Gaussian process regression
+  - active learning
+references:
+  - type: report
+    title: "Adaptive Szenarioauswahl mit ASSUME – Grenzsuche und Rechenaufwand bei der Skalierung eines Pumpspeichers in fünf Marktzeitfenstern"
+    authors:
+      - family-names: Tajjiou
+        given-names: Younes
+        orcid: "https://orcid.org/0009-0000-0913-1574"
+    year: 2026
+    version: "2.3"
+    doi: "10.5281/zenodo.25510997"
+  - type: report
+    title: "Adaptive Scientific Investigation Engine – Diskrete Grenzerkennung mit adaptiver Experimentplanung. Vergleich von fünf Auswahlstrategien auf zwei- bis vierdimensionalen Gittern"
+    authors:
+      - family-names: Tajjiou
+        given-names: Younes
+        orcid: "https://orcid.org/0009-0000-0913-1574"
+    year: 2026
+    version: "3 Revision 2"
+    doi: "10.5281/zenodo.25686382"

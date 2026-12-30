@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+license = "MIT"
+license-files = ["LICENSE"]
+name = "nexus-research-edge"
+version = "0.1.0.dev6"
+description = "Sequential boundary detection on finite grids"
+readme = "README.md"
+authors = [{name = "Younes Tajjiou"}]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.4", "threadpoolctl>=3.2"]
+classifiers = ["Private :: Do Not Upload"]
+
+[project.urls]
+"Author ORCID" = "https://orcid.org/0009-0000-0913-1574"
+
+[tool.setuptools.packages.find]
+where = ["src"]
