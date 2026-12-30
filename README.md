@@ -1,5 +1,7 @@
 # NEXUS Research EDGE
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25802447.svg)](https://doi.org/10.5281/zenodo.25802447)
+
 Project lead: [Younes Tajjiou](https://orcid.org/0009-0000-0913-1574)
 
 > Bitte nutzt NEXUS für gute Zwecke. — Younes Tajjiou  
